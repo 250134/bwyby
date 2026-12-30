@@ -13,6 +13,9 @@ function App() {
         </code>{' '}
         파일을 수정하면 화면에 바로 반영됩니다.
       </p>
+      <p className="text-slate-200">
+        배화여자대학교
+      </p>
       <button
         type="button"
         className="rounded-lg bg-blue-600 px-5 py-2.5 font-medium text-white hover:bg-blue-700"
